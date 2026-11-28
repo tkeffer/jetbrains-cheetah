@@ -26,6 +26,9 @@
                                  implementationClass="org.cheetah.CheetahFindUsagesProvider"/>
         <lang.namesValidator language="Cheetah"
                              implementationClass="org.cheetah.CheetahNamesValidator"/>
+        <lang.formatter language="Cheetah"
+                        implementationClass="org.cheetah.CheetahFormattingModelBuilder"/>
+        <langCodeStyleSettingsProvider implementation="org.cheetah.CheetahCodeStyleSettingsProvider"/>
         <renamePsiElementProcessor implementation="org.cheetah.CheetahRenameProcessor"/>
     </extensions>
 </idea-plugin>

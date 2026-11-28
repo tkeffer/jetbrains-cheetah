@@ -6,3 +6,6 @@ The plugin should support syntax highlighting, code completion, and error highli
 
 Template names end with `.tmpl`. They may include other templates, whose names end with `.inc`. A sample template can be found at https://github.com/weewx/weewx/blob/master/src/weewx_data/skins/Seasons/index.html.tmpl
 
+## Version 0.2.0
+
+This version should support reformatting of the code. 
