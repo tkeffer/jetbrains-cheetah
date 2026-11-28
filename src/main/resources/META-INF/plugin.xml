@@ -1,0 +1,31 @@
+<idea-plugin>
+    <id>org.cheetah.pycharm</id>
+    <name>Cheetah Templates</name>
+    <vendor>cheetah</vendor>
+    <description>Support for Cheetah template files (*.tmpl, *.inc).</description>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.lang</depends>
+    <depends>com.intellij.modules.python</depends>
+
+    <extensions defaultExtensionNs="com.intellij">
+        <fileType name="Cheetah" implementationClass="org.cheetah.CheetahFileType"
+                  fieldName="INSTANCE" language="Cheetah" extensions="tmpl;inc"/>
+        <lang.parserDefinition language="Cheetah"
+                               implementationClass="org.cheetah.CheetahParserDefinition"/>
+        <lang.fileViewProviderFactory language="Cheetah"
+                                      implementationClass="org.cheetah.CheetahFileViewProviderFactory"/>
+        <lang.syntaxHighlighterFactory language="Cheetah"
+                                       implementationClass="org.cheetah.CheetahSyntaxHighlighterFactory"/>
+        <editorHighlighterProvider filetype="Cheetah"
+                                   implementationClass="org.cheetah.CheetahEditorHighlighterProvider"/>
+        <colorSettingsPage implementation="org.cheetah.CheetahColorSettingsPage"/>
+        <completion.contributor language="any"
+                                implementationClass="org.cheetah.CheetahCompletionContributor"/>
+        <lang.findUsagesProvider language="Cheetah"
+                                 implementationClass="org.cheetah.CheetahFindUsagesProvider"/>
+        <lang.namesValidator language="Cheetah"
+                             implementationClass="org.cheetah.CheetahNamesValidator"/>
+        <renamePsiElementProcessor implementation="org.cheetah.CheetahRenameProcessor"/>
+    </extensions>
+</idea-plugin>
